@@ -1,0 +1,15 @@
+@use '../abstracts/_variables' as *;
+
+button{
+
+    padding:10px 25px;
+
+    color: $white;
+    font-family: $font-family-base;
+    font-weight: 700;
+    background-color: $framboise;
+
+    border: none;
+    border-radius: 5px;
+
+}

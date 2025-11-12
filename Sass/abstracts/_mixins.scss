@@ -1,0 +1,7 @@
+@use '../abstracts/_variables' as *;
+
+@mixin respond($size) {
+  @media (max-width: map-get($breakpoints, $size)) {
+    @content;
+  }
+}

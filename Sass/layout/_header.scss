@@ -1,0 +1,24 @@
+@use '../abstracts/_variables' as *;
+
+header{
+
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+    nav{
+        display: flex;
+        align-items: flex-end;
+
+        a{
+            color: $footer-color;
+            text-transform: uppercase;
+            text-decoration: none;
+            font-family: $font-family-base;
+            font-size: 0.7rem;
+            font-weight: 700;
+
+            margin: 20px 10px ;
+        }
+    }
+}

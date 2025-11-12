@@ -1,0 +1,50 @@
+    @use '../../abstracts/_variables' as *;
+    @use '../../abstracts/_mixins' as *;
+    
+    .quality{
+        display: flex;
+
+        @include respond(sm) {
+        flex-direction: column;
+        }
+
+        justify-content: center;
+        align-content: center;
+
+        img{
+            margin: 0 0 25px 0;
+            height: 40%;
+            @include respond(sm) {
+            height: 20%;
+            margin: 10px 0 10px 0;
+            }
+        }
+
+        &__section{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            width: 30%;
+
+            margin: 40px 20px;
+
+            @include respond(sm) {
+            width: auto;
+            margin: 10px 20px;
+
+            }
+
+
+
+                p{
+                    text-align: center;
+
+                    font-family: $font-family-base;
+                    font-size: 0.7rem;
+                    color: $gray;
+
+                    width: 70%;
+                }
+            }
+        }

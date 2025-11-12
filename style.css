@@ -1,0 +1,262 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+h1 {
+  color: #444444;
+  font-size: 1.6rem;
+  font-family: "Roboto", sans-serif;
+  text-align: center;
+  margin: 25px;
+}
+
+h3 {
+  font-family: "Roboto", sans-serif;
+  font-size: 1rem;
+  text-transform: uppercase;
+  color: #444444;
+  margin: 20px;
+}
+
+.pinktext {
+  color: #E83B89;
+}
+
+button {
+  padding: 10px 25px;
+  color: #FFFFFF;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  background-color: #E83B89;
+  border: none;
+  border-radius: 5px;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+header nav {
+  display: flex;
+  align-items: flex-end;
+}
+header nav a {
+  color: #444444;
+  text-transform: uppercase;
+  text-decoration: none;
+  font-family: "Roboto", sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  margin: 20px 10px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #444444;
+  font-family: "Roboto", sans-serif;
+}
+footer h2 {
+  color: #FFFFFF;
+  margin: 50px 40px;
+}
+footer p {
+  color: #747474;
+  margin: 40px;
+  margin-top: 0;
+  font-size: 0.8rem;
+}
+
+.quality {
+  display: flex;
+}
+@media (max-width: 576px) {
+  .quality {
+    flex-direction: column;
+  }
+}
+.quality {
+  justify-content: center;
+  align-content: center;
+}
+.quality img {
+  margin: 0 0 25px 0;
+  height: 40%;
+}
+@media (max-width: 576px) {
+  .quality img {
+    height: 20%;
+    margin: 10px 0 10px 0;
+  }
+}
+.quality__section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 30%;
+  margin: 40px 20px;
+}
+@media (max-width: 576px) {
+  .quality__section {
+    width: auto;
+    margin: 10px 20px;
+  }
+}
+.quality__section p {
+  text-align: center;
+  font-family: "Roboto", sans-serif;
+  font-size: 0.7rem;
+  color: #747474;
+  width: 70%;
+}
+
+.season {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 50vh;
+  background-image: url(images/main.jpg);
+  background-size: cover;
+  background-position: center;
+}
+.season__text {
+  margin: 20px 0;
+  text-align: center;
+}
+.season h2 {
+  color: #FFFFFF;
+  text-transform: uppercase;
+  font-family: "Roboto", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+}
+.season button {
+  margin: 20px 0;
+}
+
+.infos {
+  display: flex;
+}
+@media (max-width: 768px) {
+  .infos {
+    flex-wrap: wrap;
+  }
+}
+.infos {
+  justify-content: center;
+  align-items: center;
+  background-color: #efefef;
+}
+.infos__card {
+  display: flex;
+  position: relative;
+  margin: 20px 10px;
+  width: 400px;
+  border-radius: 10px;
+}
+.infos__card--club {
+  background-image: url("images/article-image-1.jpg");
+}
+.infos__card--actu {
+  background-image: url("images/article-image-2.jpg");
+}
+.infos__card {
+  background-position: center;
+  background-size: cover;
+}
+.infos__card__text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 10px 0 0 10px;
+  width: 40%;
+  height: 100%;
+  padding: 30px 0;
+  background-color: rgba(255, 255, 255, 0.95);
+}
+.infos__card__text h3 {
+  margin-top: 20px;
+  text-align: center;
+}
+.infos__card__text p {
+  border-top: 1px solid #ECECEC;
+  margin: 20px;
+  margin-top: 0;
+  padding-top: 20px;
+  text-align: center;
+  font-style: italic;
+  font-family: "Roboto", sans-serif;
+  font-size: 0.7rem;
+  color: #747474;
+}
+.infos__card__text button {
+  font-size: 0.8rem;
+  margin: 20px 10px;
+  margin-top: 0;
+  padding: 10px 15px;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+}
+.contact h3 {
+  border-bottom: 2px solid #BDECF6;
+  padding-bottom: 20px;
+}
+.contact p {
+  font-size: 0.8rem;
+  font-family: "Roboto", sans-serif;
+  color: #747474;
+  text-align: center;
+  margin: 20px 40px;
+}
+.contact__form {
+  display: flex;
+}
+@media (max-width: 768px) {
+  .contact__form {
+    flex-direction: column;
+  }
+}
+.contact__form {
+  align-items: center;
+}
+.contact__form__input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contact__form__input label {
+  font-family: "Roboto", sans-serif;
+  color: #444444;
+  font-weight: 700;
+  margin: 5px;
+}
+.contact__form__input input {
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid #747474;
+  border-radius: 5px;
+}
+.contact__form__input input::placeholder {
+  color: #747474;
+}
+.contact__form__button {
+  padding: 10px;
+}
+
+/*# sourceMappingURL=style.css.map */
